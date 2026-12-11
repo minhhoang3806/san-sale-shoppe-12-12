@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn thi Bào chế – Điền từ</title>
+<meta name="claude:search" content="Bài tập điền từ vào chỗ trống môn Bào chế, 48 câu về sinh dược học, thuốc tiêm, thuốc nhỏ mắt và nhũ tương. Có thể đảo thứ tự câu hỏi, chấm đáp án ngay, không phân biệt dấu khi gõ và ôn lại câu sai. Giao diện sáng/tối, dùng được trên điện thoại.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f6;--card:#fff;--ink:#12302b;--mute:#58716c;--line:#d3e0dd;--acc:#0e7c6b;--accb:#e3f3ef;--ok:#157a43;--okb:#dff4e7;--bad:#b3261e;--badb:#fbe4e2;--sel:#fff3d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b19;--card:#172724;--ink:#e4efec;--mute:#92aaa5;--line:#2c433f;--acc:#4cc2ab;--accb:#193630;--ok:#6fd59a;--okb:#16352437;--bad:#ff8c84;--badb:#3d1c1a;--sel:#3b3216;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1b19;--card:#172724;--ink:#e4efec;--mute:#92aaa5;--line:#2c433f;--acc:#4cc2ab;--accb:#193630;--ok:#6fd59a;--okb:#163524;--bad:#ff8c84;--badb:#3d1c1a;--sel:#3b3216;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#172724;--okb:#163524}}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100%}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;line-height:1.25;margin:8px 0 6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:600}
+:root[data-theme="dark"] .btn{color:#06201b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#06201b}}
+.btn.ghost{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+label.tg{display:flex;gap:10px;align-items:center;padding:10px 0;cursor:pointer;border-top:1px solid var(--line)}
+label.tg input{width:20px;height:20px;accent-color:var(--acc)}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .25s}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:.85rem;gap:8px;flex-wrap:wrap}
+.q{font-size:1.1rem;font-weight:600;margin:18px 0 16px;white-space:pre-wrap}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 10px;align-items:flex-start}
+.opt:hover:not([disabled]){border-color:var(--acc)}
+.opt b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accb);color:var(--acc);display:grid;place-items:center;font-size:.8rem}
+.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.bad{border-color:var(--bad);background:var(--badb)}
+.opt.pick{border-color:var(--acc);background:var(--sel)}
+.opt[disabled]{cursor:default}
+.tfrow{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+.tfrow p{margin:0 0 10px}.tfrow .g{display:flex;gap:8px}
+.tfrow .g button{flex:1;border:1.5px solid var(--line);background:var(--card);border-radius:8px;padding:8px;font-weight:600}
+.tfrow .g button.pick{border-color:var(--acc);background:var(--sel)}
+.tfrow.ok{border-color:var(--ok);background:var(--okb)}.tfrow.bad{border-color:var(--bad);background:var(--badb)}
+.fill{line-height:2.4}
+.fill input{font:inherit;color:var(--ink);background:var(--card);border:0;border-bottom:2px solid var(--acc);padding:2px 6px;min-width:110px;max-width:100%;border-radius:4px 4px 0 0}
+.fill input.ok{border-color:var(--ok);background:var(--okb)}.fill input.bad{border-color:var(--bad);background:var(--badb)}
+.fb{margin-top:16px;padding:12px 14px;border-radius:10px;font-weight:500}
+.fb.ok{background:var(--okb);color:var(--ok)}.fb.bad{background:var(--badb);color:var(--bad)}
+.fb span{display:block;color:var(--ink);font-weight:400;margin-top:4px}
+.seq{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.score{font-size:3rem;font-weight:700;color:var(--acc);margin:0;line-height:1.1}
+.rev{margin:16px 0 0;padding:0;list-style:none}.rev li{padding:10px 0;border-top:1px solid var(--line)}
+.rev small{color:var(--mute)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const DATA = [{"n":1,"t":"fill","q":"Ampicilin khan hòa tan trong nước ___ so với ampicilin trihydrat.","a":["nhanh hơn"]},{"n":2,"t":"fill","q":"USP chấp nhận griseofulvin siêu mịn với liều dùng giảm đi ___ so với dạng bột thông thường","a":["một nửa"]},{"n":3,"t":"fill","q":"Trên lâm sàng, các chế phẩm chứa nortestosteron micronise có tác dụng mạnh gấp ___ lần các chế phẩm tương ứng nhưng bào chế từ dạng bột mịn.","a":["5"]},{"n":4,"t":"fill","q":"Penicilin nếu nghiền mịn quá sẽ dễ tan trong dịch vị và bị ___ nhiều hơn.","a":["phân huỷ"]},{"n":5,"t":"fill","q":"Các dược chất chỉ thân nước sẽ khó phân bố vào phần ___ của màng tế bào","a":["lipid"]},{"n":6,"t":"fill","q":"Các dược chất có khả năng ion hóa cao sẽ khó đi qua được phần ___ của màng tế bào","a":["lipid"]},{"n":7,"t":"fill","q":"Với dạng acid yếu, khi biến thành dạng muối, sự hấp thu ở dạ dày tăng lên rất nhiều do tạo thành vùng ___","a":["micro pH"]},{"n":8,"t":"fill","q":"Tolbutamid khi dùng dạng muối natri, do ___ nhanh nên dễ gây hạ đường huyết đột ngột trong giờ đầu.","a":["hấp thu"]},{"n":9,"t":"fill","q":"Với novobioxin, dạng vô định hình dễ tan hơn dạng kết tinh ___ lần","a":["10"]},{"n":10,"t":"fill","q":"Ở dạ dày, các ___ tồn tại chủ yếu ở dạng không ion hóa và được hấp thu khá nhanh.","a":["acid yếu"]},{"n":11,"t":"fill","q":"Cloramphenicol palmitat tồn tại 4 dạng là: 3 dạng kết tinh A, B, C và dạng ___","a":["vô định hình"]},{"n":12,"t":"fill","q":"Progesteron tồn tại ___ dạng kết tinh","a":["2"]},{"n":13,"t":"fill","q":"Ở dạ dày, các base yếu chủ yếu tồn tại dưới dạng ___ và được hấp thu ở ruột non.","a":["không ion hoá"]},{"n":14,"t":"fill","q":"Tỷ trọng của siro đơn khi kiểm tra ở nhiệt độ 105°C là ___","a":["1,26"]},{"n":15,"t":"fill","q":"Phương pháp tính toán một công thức thuốc tiêm đẳng trương có thể dựa vào ___ natri clorid của dược chất","a":["đương lượng"]},{"n":16,"t":"fill","q":"Một dung dịch thực sự đẳng trương với máu phải không làm thay đổi ___ hồng cầu","a":["thể tích"]},{"n":17,"t":"fill","q":"Một dung dịch đẳng trương với máu có độ hạ băng điểm bằng ___ °C","a":["-0,52|0,52"]},{"n":18,"t":"fill","q":"Một dung dịch đẳng trương với máu phải có áp suất thẩm thấu là ___","a":["7,4 atm|7,4"]},{"n":19,"t":"fill","q":"Có 5 nhóm chất sát khuẩn thường dùng trong thuốc tiêm là: dẫn chất amoni bậc 4, các dẫn chất thủy ngân hữu cơ, các phenol, các alcol, các ___","a":["paraben"]},{"n":20,"t":"fill","q":"pH của một dung dịch thuốc tiêm có thể thay đổi trong quá trình bảo quản thuốc do: tương tác giữa các thành phần trong công thức, nhả tạp chất từ bao bì, thuốc không ___","a":["ổn định"]},{"n":21,"t":"fill","q":"Việc điều chỉnh pH của một dung dịch thuốc tiêm có 4 mục đích: tăng sinh khả dụng của thuốc, tăng độ ổn định của thuốc tiêm, giảm kích ứng, tăng ___ của dược chất","a":["độ tan"]},{"n":22,"t":"fill","q":"Acid dicarboxylic có tác dụng khóa vết các ion kim loại nặng có thể dùng trong thuốc tiêm là: acid tartaric, acid ___","a":["citric"]},{"n":23,"t":"fill","q":"Muối dinatri có tác dụng khóa vết các ion kim loại nặng có thể dùng trong thuốc tiêm là: dinatri ___","a":["edetat"]},{"n":24,"t":"fill","q":"Tác dụng chống oxy hóa của các muối sulfit trong các dung dịch tiêm chủ yếu phụ thuộc vào 2 yếu tố là: nồng độ sử dụng và ___ dung dịch","a":["pH"]},{"n":25,"t":"fill","q":"Các nhóm tá dược thường dùng trong công thức thuốc tiêm là: chất làm tăng độ tan của dược chất, chất đẳng trương hóa dung dịch, chất chống oxy hóa, chất điều chỉnh pH, ___","a":["chất bảo quản"]},{"n":26,"t":"fill","q":"Các tá dược được thêm vào công thức thuốc tiêm nhằm mục đích: ___, hiệu quả, an toàn","a":["ổn định"]},{"n":27,"t":"fill","q":"Bốn dung môi đồng tan với nước dùng pha thuốc tiêm là: polyetylen glycol, propylenglycol, ethanol, ___","a":["glycerin"]},{"n":28,"t":"fill","q":"Ba loại dung môi thường dùng pha thuốc tiêm là: nước cất, các dung môi đồng tan với nước, các dung môi ___ với nước","a":["không đồng tan"]},{"n":29,"t":"fill","q":"Hóa chất dùng để pha thuốc tiêm phải đạt độ tinh khiết về: vật lý, hóa học, ___","a":["sinh học"]},{"n":30,"t":"fill","q":"Dựa vào hệ phân tán có thể chia thuốc tiêm thành: dung dịch, bột, nhũ tương, ___","a":["hỗn dịch"]},{"n":31,"t":"fill","q":"Có thể tiêm thuốc vào cơ thể theo các đường tiêm sau: tiêm trong da, dưới da, bắp, tiêm vào mạch máu, tiêm vào ___","a":["cơ quan đích"]},{"n":32,"t":"fill","q":"Thuốc tiêm là những chế phẩm ___ có thể ở dạng ___, hoặc dạng bột","a":["vô khuẩn","lỏng"]},{"n":33,"t":"fill","q":"Có 3 đường dùng thuốc trong điều trị các bệnh về mắt là: dùng thuốc bằng cách tiêm trực tiếp vào các tổ chức bị bệnh ở mắt, dùng thuốc toàn thân, dùng thuốc ___","a":["tại chỗ"]},{"n":34,"t":"fill","q":"Khi nhỏ thuốc vào mắt, một phần dược chất được ___ qua kết mạc đi vào tuần hoàn máu làm giảm sinh khả dụng của thuốc nhỏ mắt","a":["hấp thu"]},{"n":35,"t":"fill","q":"Giác mạc được cấu tạo bởi 3 lớp mô, lớp biểu mô và lớp nội mô có hàm lượng ___ cao và lớp đệm nằm giữa có hàm lượng ___ cao","a":["lipid","nước"]},{"n":36,"t":"fill","q":"Thuốc nhỏ mắt là những chế phẩm lỏng ___, có thể là dung dịch, hỗn dịch hay nhũ tương, được ___ để điều trị hoặc chẩn đoán các bệnh về mắt","a":["vô khuẩn","nhỏ vào mắt"]},{"n":37,"t":"fill","q":"Dạng thuốc đặt vào mắt thực chất là một ___ dùng trong nhãn khoa có khả năng giải phóng dược chất trong một thời gian dài","a":["hệ điều trị"]},{"n":38,"t":"fill","q":"Dạng thuốc đặt vào mắt thực chất là một hệ điều trị dùng trong nhãn khoa có khả năng ___ dược chất trong một thời gian dài","a":["giải phóng"]},{"n":39,"t":"fill","q":"Thuốc nhỏ mắt là những chế phẩm ___, do vậy để pha chế hoặc sản xuất thuốc nhỏ mắt phải có cơ sở và thiết bị đạt yêu cầu vô khuẩn","a":["vô khuẩn"]},{"n":40,"t":"fill","q":"Để kiểm tra độ vô khuẩn của thuốc nhỏ mắt, người ta tiến hành ___ mẫu thuốc cần kiểm tra trong các môi trường thích hợp","a":["nuôi cấy"]},{"n":41,"t":"fill","q":"Có thể kéo dài thời gian lưu thuốc ở mắt bằng cách thêm vào dung dịch thuốc nhỏ mắt các chất làm tăng độ nhớt hoặc bào chế thuốc nhỏ mắt dưới dạng ___","a":["hỗn dịch"]},{"n":42,"t":"fill","q":"Để giảm kích ứng mắt, thuốc nhỏ mắt cần có ___ giống với nước mắt và ___ với dịch nước mắt","a":["pH","đẳng trương"]},{"n":43,"t":"fill","q":"Có thể làm tăng tính thấm của giác mạc đối với dược chất bằng cách thêm vào thuốc nhỏ mắt ___ hoặc điều chỉnh pH để tỉ lệ dược chất ở dạng không ion hóa cao nhất mà thuốc vẫn ổn định","a":["chất diện hoạt"]},{"n":44,"t":"fill","q":"Nhũ tương là một hệ phân tán cơ học ___ được hình thành từ hai chất lỏng không đồng tan","a":["vi dị thể"]},{"n":45,"t":"fill","q":"Thành phần của nhũ tương gồm hai pha là: Pha phân tán và ___","a":["môi trường phân tán"]},{"n":46,"t":"fill","q":"Theo nguồn gốc thì nhũ tương gồm có 2 loại: nhũ tương thiên nhiên và nhũ tương ___","a":["nhân tạo"]},{"n":47,"t":"fill","q":"Theo tỷ lệ pha phân tán và môi trường phân tán thì có 2 loại nhũ tương là: nhũ tương loãng và ___","a":["nhũ tương đặc"]},{"n":48,"t":"fill","q":"Tiêm tĩnh mạch chỉ dùng nhũ tương kiểu ___","a":["D/N|DN"]}];
+const PIN = /^(Có thể|Sử dụng được cho tất cả|Bằng nhau)/i;
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/,(?=\d)/g, '.').replace(/[^a-z0-9. ]/g, ' ').replace(/\s+/g, ' ').trim();
+let S = { sq: true, sa: true, queue: [], i: 0, score: 0, wrong: [], done: false };
+
+function start(list) {
+  S.queue = S.sq ? shuf(list) : list.slice().sort((a, b) => a.n - b.n);
+  S.i = 0; S.score = 0; S.wrong = []; render();
+}
+function home() {
+  app.innerHTML = `<h1>Ôn thi Bào chế</h1><p class="sub">Điền từ · ${DATA.length} câu</p>
+  <div class="card"><label class="tg"><input type="checkbox" id="sq" ${S.sq ? 'checked' : ''}> Đảo thứ tự câu hỏi</label>
+  <div class="row"><button class="btn" id="go">Bắt đầu làm bài</button></div></div>`;
+  $('#sq').onchange = e => S.sq = e.target.checked;
+    $('#go').onclick = () => start(DATA);
+}
+function render() {
+  if (S.i >= S.queue.length) return result();
+  const q = S.queue[S.i], pct = (S.i / S.queue.length) * 100;
+  app.innerHTML = `<div class="meta"><span>Câu ${S.i + 1}/${S.queue.length} · số gốc ${q.n}</span><span>Đúng ${S.score}</span></div>
+  <div class="bar"><i style="width:${pct}%"></i></div><div class="card"><div class="q">${q.t === 'fill' ? 'Điền vào chỗ trống' : esc(q.q)}</div><div id="body"></div><div id="fb"></div><div class="row" id="act"></div></div>`;
+  ({ mc, tf, ord, fill })[q.t](q);
+  window.scrollTo(0, 0);
+}
+function finish(q, ok, detail) {
+  if (ok) S.score++; else S.wrong.push(q);
+  $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'bad'}">${ok ? 'Chính xác!' : 'Chưa đúng.'}${detail ? `<span>${detail}</span>` : ''}</div>`;
+  $('#act').innerHTML = `<button class="btn" id="nx">${S.i + 1 >= S.queue.length ? 'Xem kết quả' : 'Câu tiếp theo'}</button>`;
+  const nx = $('#nx'); nx.onclick = () => { S.i++; render(); }; nx.focus();
+}
+function mc(q) {
+  let idx = q.o.map((_, i) => i);
+  if (S.sa) { const pin = idx.filter(i => PIN.test(q.o[i])), free = idx.filter(i => !PIN.test(q.o[i])); idx = shuf(free).concat(pin); }
+  $('#body').innerHTML = idx.map((oi, k) => `<button class="opt" data-o="${oi}"><b>${'ABCD'[k]}</b><span>${esc(q.o[oi])}</span></button>`).join('');
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    const pick = +b.dataset.o, right = q.a[0];
+    document.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.o === right) x.classList.add('ok'); });
+    if (pick !== right) b.classList.add('bad');
+    finish(q, pick === right, pick === right ? '' : 'Đáp án đúng: ' + esc(q.o[right]));
+  });
+}
+function tf(q) {
+  const ans = {}; let idx = q.o.map((_, i) => i); if (S.sa) idx = shuf(idx);
+  $('#body').innerHTML = idx.map(i => `<div class="tfrow" data-i="${i}"><p>${esc(q.o[i])}</p><div class="g"><button data-v="1">Đúng</button><button data-v="0">Sai</button></div></div>`).join('');
+  $('#act').innerHTML = '<button class="btn" id="ck" disabled>Kiểm tra</button>';
+  document.querySelectorAll('.tfrow button').forEach(b => b.onclick = () => {
+    const r = b.closest('.tfrow'); r.querySelectorAll('button').forEach(x => x.classList.remove('pick')); b.classList.add('pick');
+    ans[r.dataset.i] = b.dataset.v === '1'; $('#ck').disabled = Object.keys(ans).length < q.o.length;
+  });
+  $('#ck').onclick = () => {
+    let all = true;
+    document.querySelectorAll('.tfrow').forEach(r => { const ok = ans[r.dataset.i] === q.a[r.dataset.i]; r.classList.add(ok ? 'ok' : 'bad'); r.querySelectorAll('button').forEach(x => x.disabled = true); if (!ok) all = false; });
+    finish(q, all, all ? '' : 'Theo tài liệu, cả 4 ý đều ĐÚNG.');
+  };
+}
+function ord(q) {
+  const seq = []; const idx = S.sa ? shuf(q.o.map((_, i) => i)) : q.o.map((_, i) => i);
+  $('#body').innerHTML = '<p class="sub">Chạm lần lượt các bước theo đúng thứ tự. Chạm lại để bỏ chọn.</p>' + idx.map(i => `<button class="opt" data-i="${i}"><b>·</b><span>${esc(q.o[i])}</span></button>`).join('');
+  $('#act').innerHTML = '<button class="btn" id="ck" disabled>Kiểm tra</button><button class="btn ghost" id="rs">Chọn lại</button>';
+  const paint = () => { document.querySelectorAll('.opt').forEach(b => { const p = seq.indexOf(+b.dataset.i); b.classList.toggle('pick', p >= 0); b.firstChild.textContent = p >= 0 ? p + 1 : '·'; }); $('#ck').disabled = seq.length < q.o.length; };
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => { const i = +b.dataset.i, p = seq.indexOf(i); if (p >= 0) seq.splice(p, 1); else seq.push(i); paint(); });
+  $('#rs').onclick = () => { seq.length = 0; paint(); };
+  $('#ck').onclick = () => {
+    const ok = seq.every((v, k) => v === k);
+    document.querySelectorAll('.opt').forEach(b => { b.disabled = true; b.firstChild.textContent = +b.dataset.i + 1; b.classList.remove('pick'); b.classList.add(seq[+b.dataset.i] === +b.dataset.i ? 'ok' : 'ok'); });
+    $('#body').innerHTML = '<p class="sub">Thứ tự đúng:</p>' + q.o.map((t, i) => `<div class="opt ok"><b>${i + 1}</b><span>${esc(t)}</span></div>`).join('');
+    $('#act').innerHTML = '';
+    finish(q, ok, '');
+  };
+}
+function fill(q) {
+  let k = 0; const parts = q.q.split('___');
+  $('#body').innerHTML = '<div class="fill">' + parts.map((t, i) => esc(t) + (i < parts.length - 1 ? `<input data-k="${k++}" autocomplete="off" aria-label="Chỗ trống ${i + 1}">` : '')).join('') + '</div>';
+  $('#act').innerHTML = '<button class="btn" id="ck">Kiểm tra</button>';
+  const ins = [...document.querySelectorAll('.fill input')]; ins[0].focus();
+  ins.forEach(x => x.onkeydown = e => { if (e.key === 'Enter') $('#ck').click(); });
+  $('#ck').onclick = () => {
+    let all = true;
+    ins.forEach((x, j) => {
+      const u = norm(x.value), alts = q.a[j].split('|');
+      const ok = u && alts.some(a => u === norm(a));
+      x.classList.add(ok ? 'ok' : 'bad'); x.disabled = true; if (!ok) all = false;
+    });
+    finish(q, all, all ? '' : 'Đáp án: ' + q.a.map(a => esc(a.split('|')[0])).join(' · '));
+    if (!all) {
+      $('#act').insertAdjacentHTML('beforeend', '<button class="btn ghost" id="ov">Tôi viết đúng, tính điểm</button>');
+      $('#ov').onclick = () => { S.score++; S.wrong.pop(); $('#ov').remove(); $('#fb').innerHTML = '<div class="fb ok">Đã tính là đúng.</div>'; };
+    }
+  };
+}
+function result() {
+  const n = S.queue.length, p = Math.round(S.score / n * 100);
+  app.innerHTML = `<h1>Kết quả</h1><div class="card"><p class="score">${S.score}/${n}</p><p class="sub">${p}% câu đúng</p>
+  ${S.wrong.length ? `<p><b>Các câu cần ôn lại (${S.wrong.length}):</b></p><ul class="rev">${S.wrong.map(q => `<li><small>Câu gốc ${q.n}</small><br>${esc(q.q.split('\n')[0])}</li>`).join('')}</ul>` : '<p>Bạn trả lời đúng toàn bộ.</p>'}
+  <div class="row">${S.wrong.length ? '<button class="btn" id="rw">Ôn lại câu sai</button>' : ''}<button class="btn ghost" id="again">Làm lại từ đầu</button></div></div>`;
+  if (S.wrong.length) $('#rw').onclick = () => start(S.wrong.slice());
+  $('#again').onclick = home;
+}
+home();
+</script>
+</body>
+</html>
